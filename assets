@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sample Cafe ロゴ">
+  <rect width="120" height="120" rx="18" fill="#8d6e63"/>
+  <g transform="translate(20,28)" fill="#fff" font-family="sans-serif" font-weight="700">
+    <text x="0" y="36" font-size="36">SC</text>
+  </g>
+</svg>
